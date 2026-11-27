@@ -42,7 +42,7 @@ class AuthController extends Controller
         }
 
         return back()
-            ->withErrors(['email' => 'Credenciales incorrectas o usuario inactivo.'])
+            ->withErrors(['email' => 'Revisa tus datos y intenta nuevamente Juan Pablo'])
             ->onlyInput('email');
     }
 
